@@ -1,7 +1,3 @@
-# User Model
-
-# User Model
-
 ## Chiffrement des données:
 > Nous utiliserons le module **Django Cryptography** pour chiffrer les données personnelles (sensibles ou non sensibles) des utilisateurs.
 [documentation](https://django-cryptography.readthedocs.io/en/latest/index.html)
