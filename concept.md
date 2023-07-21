@@ -15,7 +15,7 @@ Utilisateur ou joueur
     Pseudo
     mail
     password
-    Avatar
+    ~~Avatar~~
 
 
 ## Px_Battle:
