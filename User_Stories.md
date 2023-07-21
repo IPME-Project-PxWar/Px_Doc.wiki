@@ -73,3 +73,6 @@ Un admin peut retirer les droits de peintures à un user de façon définitive
 - ~~User 0..1 => 0..* Cell~~
 
 ---
+## "Use Case" :
+
+![use case diagram](https://github.com/IPME-Project-PxWar/Px_Doc/blob/main/Assets/imgs/Uses_Cases%202023-07-21%20132422.png)
