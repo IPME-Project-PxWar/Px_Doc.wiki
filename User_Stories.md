@@ -65,11 +65,11 @@ Un admin peut retirer les droits de peintures à un user de façon définitive
 
 ## Relations :
 
-~~- Battle 0..1 => 0..1 Grid~~
-~~- Grid 0..* => 0..1 Battle~~
-~~- Grid 0..1 => 0..* Cell~~
-~~- Cell 0..* => 0..1Grid~~
-~~- Cell 0..1 => 0..1 User~~
-~~- User 0..1 => 0..* Cell~~
+- ~~Battle 0..1 => 0..1 Grid~~
+- ~~Grid 0..* => 0..1 Battle~~
+- ~~Grid 0..1 => 0..* Cell~~
+- ~~Cell 0..* => 0..1Grid~~
+- ~~Cell 0..1 => 0..1 User~~
+- ~~User 0..1 => 0..* Cell~~
 
 ---
