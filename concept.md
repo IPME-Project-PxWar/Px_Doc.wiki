@@ -12,9 +12,10 @@ Seront utilisés les dénominations suivantes pour correspondre à leur définit
 
 Utilisateur ou joueur
 
-    Pseudo
-    mail
-    password
+    - username : Pseudo 
+    - email : Mail 
+    - password : Password
+    - last_px_dropped_at : DateTime dernier pixel posé
 
 
 ## Px_Battle:
